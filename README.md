@@ -3,7 +3,7 @@
 <!-- ╚══════════════════════════════════════════════════════════╝ -->
 
 <!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0705,45:1f0d06,100:f2672e&height=190&section=header&text=Kalpit%20Nagar&fontSize=58&fontColor=ffffff&fontAlignY=38&fontAlign=50&desc=AI%2FML%20%26%20Full-Stack%20Engineer%20%E2%80%A2%20SVNIT%20Surat&descColor=ffb088&descAlignY=62&descAlign=50&animation=fadeIn" width="100%" alt="Kalpit Nagar Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0705,45:1f0d06,100:f2672e&height=190&section=header&text=Kalpit%20Nagar&fontSize=58&fontColor=ffffff&fontAlignY=38&fontAlign=50&desc=AI%2FML%20%C2%B7%20Full-Stack%20Engineer%20%C2%B7%20SVNIT%20Surat&descColor=ffb088&descAlignY=62&descAlign=50&animation=fadeIn" width="100%" alt="Kalpit Nagar Banner" />
 
 <div align="center">
 
