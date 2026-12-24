@@ -3,54 +3,28 @@
     "repo": "gitkrypton18/TRINETRA-FORENSICS-AI-Bank-Telecom-Analyzer",
     "deploy_url": "",
     "screenshot_path": "https://kalpitnagar.vercel.app/trinetra/landing.png",
-    "description": "1st place overall at E-RAKSHAK 2026 (458 teams). AI-assisted financial & telecom investigation workspace analyzing 133K+ records with an 11-model risk ensemble, 3D money-flow graph, and multilingual RAG copilot.",
-    "tech_stack": [
-      "Python",
-      "FastAPI",
-      "Next.js",
-      "Three.js",
-      "XGBoost",
-      "NetworkX"
-    ]
+    "description": "Full-stack financial fraud analytics platform with entity resolution, an 11-model risk ensemble, and a 3D money-flow dashboard across 133K+ banking and telecom records.",
+    "tech_stack": ["Python", "FastAPI", "Next.js", "Three.js", "XGBoost"]
   },
   {
     "repo": "gitkrypton18/LedgerWatch-AI",
     "deploy_url": "https://ledger-watch-ai.vercel.app/",
     "screenshot_path": "https://raw.githubusercontent.com/gitkrypton18/LedgerWatch-AI/main/docs/dashboard_after_upload.png",
-    "description": "Unsupervised fraud detection platform trained on 6.3M rows with calibrated 0-100 risk scoring, Tesseract OCR invoice parsing, and SHAP waterfall explanations.",
-    "tech_stack": [
-      "Python",
-      "FastAPI",
-      "PostgreSQL",
-      "scikit-learn",
-      "React",
-      "TailwindCSS"
-    ]
+    "description": "Unsupervised Isolation Forest pipeline trained on 6.3M rows with calibrated 0-100 risk scoring, Tesseract OCR invoice parsing, and SHAP explanations inside a React dashboard.",
+    "tech_stack": ["Python", "FastAPI", "PostgreSQL", "scikit-learn", "React"]
   },
   {
     "repo": "gitkrypton18/Muscle-Up-Gym",
     "deploy_url": "https://muscle-up-gym.vercel.app/",
     "screenshot_path": "https://raw.githubusercontent.com/gitkrypton18/Muscle-Up-Gym/main/screenshots/admin/02-dashboard.png",
-    "description": "Full-stack gym CRM and public portal with live KPI dashboard, member onboarding, dynamic pricing, and automated WhatsApp renewal reminders.",
-    "tech_stack": [
-      "React",
-      "Supabase",
-      "Vite",
-      "TailwindCSS"
-    ]
+    "description": "Full-stack gym CRM and public portal with admin KPI dashboard, member onboarding, dynamic pricing, and automated WhatsApp renewal reminders.",
+    "tech_stack": ["React", "Vite", "Supabase", "TailwindCSS"]
   },
   {
     "repo": "gitkrypton18/AI-Powered-Blog-Generation",
     "deploy_url": "https://ai-blog-woad-chi.vercel.app",
     "screenshot_path": "https://raw.githubusercontent.com/gitkrypton18/AI-Powered-Blog-Generation/main/assets/screenshots/blog-generator.png",
-    "description": "Full-stack AI writing workspace powered by Groq (Llama 3) with a selected-text rewrite copilot, Unsplash image search, and PDF/DOCX/Markdown exports.",
-    "tech_stack": [
-      "React",
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "Groq API",
-      "TailwindCSS"
-    ]
+    "description": "Full-stack writing assistant using Groq (Llama 3) with a selected-text rewrite copilot, Unsplash image search, and PDF/DOCX/Markdown exports.",
+    "tech_stack": ["Node.js", "Express", "MongoDB", "React", "Groq API"]
   }
 ]
