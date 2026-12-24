@@ -197,3 +197,46 @@
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f2672e,55:1f0d06,100:0b0705&height=120&section=footer&text=kalpitnagar.vercel.app&fontSize=16&fontColor=ffb088&fontAlignY=68&fontAlign=50&animation=fadeIn" width="100%" alt="Footer Banner" />
+
+
+<!-- PROJECTS-START -->
+<!-- This section is dynamically updated by manage_projects.py. Do not edit directly. -->
+
+<div align="center">
+
+### 🟢 [TRINETRA-FORENSICS-AI-Bank-Telecom-Analyzer](https://github.com/gitkrypton18/TRINETRA-FORENSICS-AI-Bank-Telecom-Analyzer)
+
+> 1st place overall at E-RAKSHAK 2026 (458 teams). AI-assisted financial & telecom investigation workspace analyzing 133K+ records with an 11-model risk ensemble, 3D money-flow graph, and multilingual RAG copilot.
+
+<p align="left"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Next.Js-555555?style=flat-square" alt="Next.js" /> <img src="https://img.shields.io/badge/Three.Js-555555?style=flat-square" alt="Three.js" /> <img src="https://img.shields.io/badge/Xgboost-555555?style=flat-square" alt="XGBoost" /> <img src="https://img.shields.io/badge/Networkx-555555?style=flat-square" alt="NetworkX" /> &nbsp;&nbsp;•&nbsp;&nbsp; <a href="https://trinetra-forensics.vercel.app"><b>🚀 Live Demo</b></a></p>
+<img src="https://kalpitnagar.vercel.app/trinetra/landing.png" width="100%" style="border-radius: 8px; border: 1px solid #30363d; margin-top: 10px;" alt="TRINETRA-FORENSICS-AI-Bank-Telecom-Analyzer Dashboard" />
+
+<hr style="height: 1px; background-color: #30363d; border: none; margin: 2rem 0;" />
+
+### 🟢 [LedgerWatch-AI](https://github.com/gitkrypton18/LedgerWatch-AI)
+
+> Unsupervised fraud detection platform trained on 6.3M rows with calibrated 0-100 risk scoring, Tesseract OCR invoice parsing, and SHAP waterfall explanations.
+
+<p align="left"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Postgresql-555555?style=flat-square" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Scikit%20Learn-555555?style=flat-square" alt="scikit-learn" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Tailwindcss-555555?style=flat-square" alt="TailwindCSS" /> &nbsp;&nbsp;•&nbsp;&nbsp; <a href="https://ledger-watch-ai.vercel.app/"><b>🚀 Live Demo</b></a></p>
+<img src="https://raw.githubusercontent.com/gitkrypton18/LedgerWatch-AI/main/docs/dashboard_after_upload.png" width="100%" style="border-radius: 8px; border: 1px solid #30363d; margin-top: 10px;" alt="LedgerWatch-AI Dashboard" />
+
+<hr style="height: 1px; background-color: #30363d; border: none; margin: 2rem 0;" />
+
+### 🟢 [Muscle-Up-Gym](https://github.com/gitkrypton18/Muscle-Up-Gym)
+
+> Full-stack gym CRM and public portal with live KPI dashboard, member onboarding, dynamic pricing, and automated WhatsApp renewal reminders.
+
+<p align="left"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Supabase-555555?style=flat-square" alt="Supabase" /> <img src="https://img.shields.io/badge/Vite-555555?style=flat-square" alt="Vite" /> <img src="https://img.shields.io/badge/Tailwindcss-555555?style=flat-square" alt="TailwindCSS" /> &nbsp;&nbsp;•&nbsp;&nbsp; <a href="https://muscle-up-gym.vercel.app/"><b>🚀 Live Demo</b></a></p>
+<img src="https://raw.githubusercontent.com/gitkrypton18/Muscle-Up-Gym/main/screenshots/admin/02-dashboard.png" width="100%" style="border-radius: 8px; border: 1px solid #30363d; margin-top: 10px;" alt="Muscle-Up-Gym Dashboard" />
+
+<hr style="height: 1px; background-color: #30363d; border: none; margin: 2rem 0;" />
+
+### 🟢 [AI-Powered-Blog-Generation](https://github.com/gitkrypton18/AI-Powered-Blog-Generation)
+
+> Full-stack AI writing workspace powered by Groq (Llama 3) with a selected-text rewrite copilot, Unsplash image search, and PDF/DOCX/Markdown exports.
+
+<p align="left"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Node.Js-555555?style=flat-square" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-555555?style=flat-square" alt="Express" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" /> <img src="https://img.shields.io/badge/Groq%20Api-555555?style=flat-square" alt="Groq API" /> <img src="https://img.shields.io/badge/Tailwindcss-555555?style=flat-square" alt="TailwindCSS" /> &nbsp;&nbsp;•&nbsp;&nbsp; <a href="https://ai-blog-woad-chi.vercel.app"><b>🚀 Live Demo</b></a></p>
+<img src="https://raw.githubusercontent.com/gitkrypton18/AI-Powered-Blog-Generation/main/assets/screenshots/blog-generator.png" width="100%" style="border-radius: 8px; border: 1px solid #30363d; margin-top: 10px;" alt="AI-Powered-Blog-Generation Dashboard" />
+
+</div>
+<!-- PROJECTS-END -->
