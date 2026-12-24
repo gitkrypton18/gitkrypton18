@@ -1,14 +1,29 @@
 [
   {
-    "repo": "gitkrypton18/LedgerWatch-AI",
-    "deploy_url": "https://ledger-watch-ai.vercel.app/",
-    "screenshot_path": "https://raw.githubusercontent.com/gitkrypton18/LedgerWatch-AI/main/docs/dashboard_after_upload.png",
-    "description": "Enterprise-Grade Fraud Detection & Transaction Monitoring Platform. Uses unsupervised Isolation Forest trained on 6.3M rows to detect financial anomalies, calibrated to a 0-100 risk score and explained visually via SHAP waterfall charts.",
+    "repo": "gitkrypton18/TRINETRA-FORENSICS-AI-Bank-Telecom-Analyzer",
+    "deploy_url": "",
+    "screenshot_path": "https://kalpitnagar.vercel.app/trinetra/landing.png",
+    "description": "1st place overall at E-RAKSHAK 2026 (458 teams). AI-assisted financial & telecom investigation workspace analyzing 133K+ records with an 11-model risk ensemble, 3D money-flow graph, and multilingual RAG copilot.",
     "tech_stack": [
       "Python",
       "FastAPI",
-      "React",
+      "Next.js",
+      "Three.js",
+      "XGBoost",
+      "NetworkX"
+    ]
+  },
+  {
+    "repo": "gitkrypton18/LedgerWatch-AI",
+    "deploy_url": "https://ledger-watch-ai.vercel.app/",
+    "screenshot_path": "https://raw.githubusercontent.com/gitkrypton18/LedgerWatch-AI/main/docs/dashboard_after_upload.png",
+    "description": "Unsupervised fraud detection platform trained on 6.3M rows with calibrated 0-100 risk scoring, Tesseract OCR invoice parsing, and SHAP waterfall explanations.",
+    "tech_stack": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
       "scikit-learn",
+      "React",
       "TailwindCSS"
     ]
   },
@@ -16,7 +31,7 @@
     "repo": "gitkrypton18/Muscle-Up-Gym",
     "deploy_url": "https://muscle-up-gym.vercel.app/",
     "screenshot_path": "https://raw.githubusercontent.com/gitkrypton18/Muscle-Up-Gym/main/screenshots/admin/02-dashboard.png",
-    "description": "Premium, production-grade gym management platform featuring a God-Level 3D user interface, automated WhatsApp reminders, couple membership linking, dynamic settings synchronization, and admin approval systems.",
+    "description": "Full-stack gym CRM and public portal with live KPI dashboard, member onboarding, dynamic pricing, and automated WhatsApp renewal reminders.",
     "tech_stack": [
       "React",
       "Supabase",
@@ -28,13 +43,13 @@
     "repo": "gitkrypton18/AI-Powered-Blog-Generation",
     "deploy_url": "https://ai-blog-woad-chi.vercel.app",
     "screenshot_path": "https://raw.githubusercontent.com/gitkrypton18/AI-Powered-Blog-Generation/main/assets/screenshots/blog-generator.png",
-    "description": "Full-stack automated content engine that generates complete blog articles and contextual header images using Hugging Face models. Features a Quill rich-text editor, text tone/SEO regeneration, and multi-format exports.",
+    "description": "Full-stack AI writing workspace powered by Groq (Llama 3) with a selected-text rewrite copilot, Unsplash image search, and PDF/DOCX/Markdown exports.",
     "tech_stack": [
+      "React",
       "Node.js",
       "Express",
       "MongoDB",
-      "React",
-      "HuggingFace",
+      "Groq API",
       "TailwindCSS"
     ]
   }
